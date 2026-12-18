@@ -1,2 +1,9 @@
 #!/bin/bash
-python3 "$PYFILE"
+
+count=1
+
+while true; do
+	echo "Process running: $count"
+	((count++))
+	sleep 1
+done
