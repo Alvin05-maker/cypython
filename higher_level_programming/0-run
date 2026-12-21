@@ -1,9 +1,10 @@
 #!/bin/bash
 
-count=1
+count=500
 
 while true; do
 	echo "Process running: $count"
-	((count++))
-	sleep 1
+	python3 3-print_integer.py
+	((count--))
+	sleep 3
 done
